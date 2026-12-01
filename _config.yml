@@ -1,0 +1,17 @@
+title: 日記
+lang: ja
+timezone: Asia/Tokyo
+theme: minima
+
+header_pages:
+  - search.md
+
+minima:
+  date_format: "%Y-%m-%d"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
