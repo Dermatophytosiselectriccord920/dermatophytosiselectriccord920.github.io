@@ -2,7 +2,7 @@
 layout: home
 ---
 
-<img src="https://i.gyazo.com/4b00609408deee65fcdc8afb9db9de94.jpg" width="240" alt="アイコン">
+<img src="https://i.gyazo.com/e20940ae8d8fa010281b9fa50d544277.jpg" width="120" alt="アイコン">
 
 Kanon Inoue
 
